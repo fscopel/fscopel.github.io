@@ -4,9 +4,9 @@ title: "Fly Dreamer - Privacy Policy"
 permalink: /privacy/fly-dreamer/
 ---
 
-Last updated: December 1, 2026
+Last updated: December 6, 2026
 
-Fly Dreamer is a slingshot flying game provided by CoffeeCup Dev. This policy applies to the Android app `com.fabiodev404.flydreamer` and to the Windows and Linux versions sold on Steam. CoffeeCup Dev does not run its own servers and does not collect personal information itself. The Android version uses Google services for ads, optional leaderboards and the optional "Remove Ads" purchase; the Steam version uses Steam for leaderboards and achievements. Both are described below.
+Fly Dreamer is a slingshot flying game provided by CoffeeCup Dev. This policy applies to the Android app `com.fabiodev404.flydreamer` and to the Windows and Linux versions sold on Steam. CoffeeCup Dev does not run its own servers. The Android version uses Google services for ads, optional leaderboards and the optional "Remove Ads" purchase; the Steam version uses Steam for leaderboards and achievements; the Android and Linux versions send gameplay statistics to GameAnalytics. All of these are described below.
 
 ### Age
 
@@ -30,15 +30,28 @@ If you sign in with Google Play Games, the game submits your best distance, alti
 
 The optional "Remove Ads" purchase is processed by Google Play. CoffeeCup Dev receives only the purchase status needed to turn off the forced ads; we never see your payment details. Google's handling of purchase data is covered by the [Google Payments Privacy Notice](https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice).
 
+### Gameplay statistics (GameAnalytics, Android and Linux)
+
+The Android version and the Linux version on Steam send gameplay statistics to GameAnalytics, a service that shows us how the game is played so we can improve it. The game sends:
+
+- play sessions: when the game is opened and closed and how long you play;
+- each flight: the stage, distance flown, how the flight ended, stages unlocked, and how the launch, boost, rocket and parachute controls were used;
+- which menu buttons you press, which upgrades, planes and paints you buy, and the in-game gold you earn and spend;
+- whether ads were shown, clicked or watched to the end, and which in-app purchases were made (not their price or any payment details).
+
+Along with these, the GameAnalytics software in the game sends device information such as the device model, operating system and version, connection type and game version, and a device identifier; on Android this may be your device's advertising ID or an ID specific to the app. GameAnalytics also receives your IP address when the game connects, and the statistics we see show your country. The game does not send your name, email address, Google or Steam account, or your precise location. We use these statistics only in aggregate, to see how the game is played, not to identify you.
+
+GameAnalytics processes this data on our behalf under its Data Processing Addendum and keeps event-level data for up to 12 months. See the [GameAnalytics Privacy Notice](https://www.gameanalytics.com/trust/privacy-notice). On Android you can reset or delete your advertising ID in **Settings > Privacy > Ads**.
+
 ### Steam version (Windows and Linux)
 
-The Steam version has no ads and no in-game purchases. It uses Steam (Valve Corporation) to unlock Steam achievements and to submit your best distance, altitude and speed and your total money earned to Steam leaderboards; to show the boards it reads your Steam name and Steam ID. Other players can see your Steam name, achievements and scores according to your Steam profile privacy settings. Purchases of the game are handled by Steam; CoffeeCup Dev never sees your payment details. Valve's handling of your data is covered by the [Steam Privacy Policy](https://store.steampowered.com/privacy_agreement/), and you can manage your profile's visibility in your Steam privacy settings.
+The Steam version has no ads and no in-game purchases. The Linux version sends gameplay statistics to GameAnalytics as described above; the Windows version does not. Both use Steam (Valve Corporation) to unlock Steam achievements and to submit your best distance, altitude and speed and your total money earned to Steam leaderboards; to show the boards it reads your Steam name and Steam ID. Other players can see your Steam name, achievements and scores according to your Steam profile privacy settings. Purchases of the game are handled by Steam; CoffeeCup Dev never sees your payment details. Valve's handling of your data is covered by the [Steam Privacy Policy](https://store.steampowered.com/privacy_agreement/), and you can manage your profile's visibility in your Steam privacy settings.
 
 ### Service providers and your rights
 
-Google provides AdMob, Play Games Services and Play Billing under [Google's Privacy Policy](https://policies.google.com/privacy); Valve provides Steam under the Steam Privacy Policy. The game does not include any other analytics, crash-reporting or tracking services, and does not request your location, contacts, camera or microphone.
+Google provides AdMob, Play Games Services and Play Billing under [Google's Privacy Policy](https://policies.google.com/privacy); Valve provides Steam under the Steam Privacy Policy; GameAnalytics provides gameplay statistics under the GameAnalytics Privacy Notice. The game does not include any other analytics, crash-reporting or tracking services, and does not request your location, contacts, camera or microphone.
 
-Depending on where you live, you may have rights to access, correct or delete your data, or to object to its processing. Because CoffeeCup Dev holds no personal data about you, most requests are handled through the Google and Steam controls above, but you can contact us for help. If you email us, we receive your address and message and use them only to reply.
+Depending on where you live, you may have rights to access, correct or delete your data, or to object to its processing. Requests about ads, leaderboards and purchases are handled through the Google and Steam controls above. For gameplay statistics, contact us and we will pass your request to GameAnalytics, which handles it on our behalf; you can also contact us for help with anything else. If you email us, we receive your address and message and use them only to reply.
 
 ### Changes and contact
 
