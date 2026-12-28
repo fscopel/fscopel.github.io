@@ -4,9 +4,9 @@ title: "Fly Dreamer - Privacy Policy"
 permalink: /privacy/fly-dreamer/
 ---
 
-Last updated: December 6, 2026
+Last updated: December 28, 2026
 
-Fly Dreamer is a slingshot flying game provided by CoffeeCup Dev. This policy applies to the Android app `com.fabiodev404.flydreamer` and to the Windows and Linux versions sold on Steam. CoffeeCup Dev does not run its own servers. The Android version uses Google services for ads, optional leaderboards and the optional "Remove Ads" purchase; the Steam version uses Steam for leaderboards and achievements; the Android and Linux versions send gameplay statistics to GameAnalytics. All of these are described below.
+Fly Dreamer is a slingshot flying game provided by CoffeeCup Dev. This policy applies to the Android app `com.fabiodev404.flydreamer` and to the Windows and Linux versions sold on Steam. CoffeeCup Dev does not run its own servers. The Android version uses Google services for ads, optional leaderboards and optional in-app purchases ("Remove Ads" and gold packs); the Steam version uses Steam for leaderboards and achievements; the Android and Linux versions send gameplay statistics to GameAnalytics. All of these are described below.
 
 ### Age
 
@@ -14,7 +14,7 @@ The game is intended for ages 13 and up and is not directed at children under 13
 
 ### Progress stored on your device
 
-Your money, planes, upgrades, unlocked stages, best distance, altitude and speed, settings, the ad timer and whether you bought "Remove Ads" are saved on your device only. In-game money has no real-world value. On Android, clearing the app's storage or uninstalling the game erases this data, and Android may back it up according to your device settings; CoffeeCup Dev does not receive those backups. On Windows and Linux the save file is kept in the game's folder in your user profile.
+Your gold, planes, upgrades, unlocked stages, flight records (such as best distance, altitude, speed, airtime and pickups), settings, the ad timer, whether you bought "Remove Ads" and the Google Play purchase tokens of gold packs you bought (so each pack is paid out only once) are saved on your device only. In-game gold has no real-world value and cannot be exchanged for money. On Android, clearing the app's storage or uninstalling the game erases this data, including any gold you bought, and Android may back it up according to your device settings; CoffeeCup Dev does not receive those backups. On Windows and Linux the save file is kept in the game's folder in your user profile.
 
 ### Ads (Google AdMob, Android only)
 
@@ -24,11 +24,11 @@ Where the law requires it (for example in the European Economic Area and the UK)
 
 ### Optional leaderboards (Google Play Games, Android only)
 
-If you sign in with Google Play Games, the game submits your best distance, altitude and speed and your total money earned to Google Play Games leaderboards, and reads your Play Games name and player ID to show the boards. Other players can see your Play Games name and scores according to your Play Games profile settings. Signing in is optional and the whole game can be played without it. You can manage or delete your Play Games profile and its data in the Google Play Games app or your Google Account.
+If you sign in with Google Play Games, the game submits your longest flight, longest airtime, most pickups in one flight, top speed and total gold earned to Google Play Games leaderboards, and reads your Play Games name and player ID to show the boards. Other players can see your Play Games name and scores according to your Play Games profile settings. Signing in is optional and the whole game can be played without it. You can manage or delete your Play Games profile and its data in the Google Play Games app or your Google Account.
 
-### "Remove Ads" purchase (Google Play Billing, Android only)
+### In-app purchases (Google Play Billing, Android only)
 
-The optional "Remove Ads" purchase is processed by Google Play. CoffeeCup Dev receives only the purchase status needed to turn off the forced ads; we never see your payment details. Google's handling of purchase data is covered by the [Google Payments Privacy Notice](https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice).
+The optional "Remove Ads" purchase and the optional gold packs are processed by Google Play. The game receives only the purchase information it needs to turn off the forced ads or add the gold you bought, such as the product, the purchase status and a purchase token; we never see your payment details. Google's handling of purchase data is covered by the [Google Payments Privacy Notice](https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice).
 
 ### Gameplay statistics (GameAnalytics, Android and Linux)
 
@@ -45,7 +45,7 @@ GameAnalytics processes this data on our behalf under its Data Processing Addend
 
 ### Steam version (Windows and Linux)
 
-The Steam version has no ads and no in-game purchases. The Linux version sends gameplay statistics to GameAnalytics as described above; the Windows version does not. Both use Steam (Valve Corporation) to unlock Steam achievements and to submit your best distance, altitude and speed and your total money earned to Steam leaderboards; to show the boards it reads your Steam name and Steam ID. Other players can see your Steam name, achievements and scores according to your Steam profile privacy settings. Purchases of the game are handled by Steam; CoffeeCup Dev never sees your payment details. Valve's handling of your data is covered by the [Steam Privacy Policy](https://store.steampowered.com/privacy_agreement/), and you can manage your profile's visibility in your Steam privacy settings.
+The Steam version has no ads and no in-game purchases. The Linux version sends gameplay statistics to GameAnalytics as described above; the Windows version does not. Both use Steam (Valve Corporation) to unlock Steam achievements and to submit your longest flight, longest airtime, most pickups in one flight, top speed and total gold earned to Steam leaderboards; to show the boards it reads your Steam name and Steam ID. Other players can see your Steam name, achievements and scores according to your Steam profile privacy settings. Purchases of the game are handled by Steam; CoffeeCup Dev never sees your payment details. Valve's handling of your data is covered by the [Steam Privacy Policy](https://store.steampowered.com/privacy_agreement/), and you can manage your profile's visibility in your Steam privacy settings.
 
 ### Service providers and your rights
 
