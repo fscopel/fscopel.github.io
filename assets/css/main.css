@@ -1112,3 +1112,55 @@ a:hover {
     background: var(--color-accent);
     color: var(--color-text-primary);
 }
+
+/* Links inside cards and text */
+.card-link {
+    display: inline-block;
+    margin-top: var(--spacing-md);
+    font-weight: 600;
+}
+
+/* Text pages: privacy policies and terms */
+.page-content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: calc(var(--header-height) + var(--spacing-2xl)) var(--spacing-lg) var(--spacing-2xl);
+}
+
+.page-content h1 {
+    font-size: var(--font-size-3xl);
+}
+
+.page-content h2 {
+    font-size: var(--font-size-2xl);
+}
+
+.page-content h3 {
+    font-size: var(--font-size-xl);
+}
+
+.page-content h2,
+.page-content h3 {
+    margin-top: var(--spacing-lg);
+}
+
+.page-content p,
+.page-content ul,
+.page-content ol {
+    margin-top: var(--spacing-sm);
+}
+
+.page-content ul,
+.page-content ol {
+    padding-left: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .cta-card {
+        padding: var(--spacing-xl) var(--spacing-md);
+    }
+
+    .about-stats {
+        gap: var(--spacing-md);
+    }
+}
