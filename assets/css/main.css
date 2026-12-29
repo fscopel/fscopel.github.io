@@ -1155,6 +1155,47 @@ a:hover {
     padding-left: var(--spacing-md);
 }
 
+.page-content .btn {
+    margin-top: var(--spacing-md);
+}
+
+/* Cookie question (assets/js/analytics.js) */
+.consent {
+    position: fixed;
+    z-index: 1100;
+    left: var(--spacing-sm);
+    bottom: var(--spacing-sm);
+    width: min(440px, 100vw - 2 * var(--spacing-sm));
+    padding: var(--spacing-md);
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--glass-border-hover);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    font-size: var(--font-size-sm);
+}
+
+.consent div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.consent button {
+    min-height: 44px;
+    background: var(--glass-bg-hover);
+    border: 1px solid var(--glass-border-hover);
+    border-radius: var(--radius-full);
+    color: var(--color-text-primary);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.consent button:hover {
+    border-color: var(--color-text-primary);
+}
+
 @media (max-width: 768px) {
     .cta-card {
         padding: var(--spacing-xl) var(--spacing-md);

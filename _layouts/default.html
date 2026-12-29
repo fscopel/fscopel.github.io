@@ -34,5 +34,7 @@
     {% include footer.html %}
 
     <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    {% comment %} The apps' policies and terms use the "page" layout and stay free of analytics. {% endcomment %}
+    {% unless page.layout == 'page' %}<script src="{{ '/assets/js/analytics.js' | relative_url }}"></script>{% endunless %}
 </body>
 </html>
